@@ -21,7 +21,7 @@ export type CalendarNote = {
   candleLighting: string | null;
 };
 
-const ST_LOUIS = new Location(38.627, -90.1994, false, CONGREGATION_TZ, "St. Louis", "US");
+const ST_LOUIS = new Location(40.0786, -75.2085, false, CONGREGATION_TZ, "Lafayette Hill", "US");
 const TIMED = new Set(["Candle lighting", "Havdalah"]);
 const MAX_SPAN_DAYS = 400;
 

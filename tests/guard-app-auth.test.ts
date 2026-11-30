@@ -193,7 +193,7 @@ describe("guard: every app entry point checks the viewer", () => {
     expect(files(APP).map(rel).filter((r) => r.startsWith("api/cron/"))).toEqual([CRON_ROUTE]);
     // The schedule calls it once a day, early morning in St. Louis.
     const vercel = JSON.parse(readFileSync("vercel.json", "utf8")) as { schedules?: Record<string, { path?: string; schedule?: string; timezone?: string }>; crons?: unknown };
-    expect(Object.values(vercel.schedules ?? {})).toEqual([{ schedule: "0 6 * * *", timezone: "America/Chicago", path: "/api/cron/daily", requestMethod: "POST" }]);
+    expect(Object.values(vercel.schedules ?? {})).toEqual([{ schedule: "0 6 * * *", timezone: "America/New_York", path: "/api/cron/daily", requestMethod: "POST" }]);
     expect(vercel.crons).toBeUndefined();
   });
 });

@@ -133,8 +133,8 @@ const median = (xs: number[]): number => {
 };
 
 /** The Chicago calendar day of a timestamp column. */
-const chicagoDay = (col: SQL | { _: unknown }) => sql`((${col}) at time zone 'America/Chicago')::date`;
-const between = (col: SQL | { _: unknown }, p: Period): SQL => sql`${chicagoDay(col)} >= ${p.from}::date and ${chicagoDay(col)} <= ${p.to}::date`;
+const localDay = (col: SQL | { _: unknown }) => sql`((${col}) at time zone 'America/New_York')::date`;
+const between = (col: SQL | { _: unknown }, p: Period): SQL => sql`${localDay(col)} >= ${p.from}::date and ${localDay(col)} <= ${p.to}::date`;
 
 export async function getReport(db: Db, actor: Actor, period: Period, now: Date = new Date()): Promise<Report> {
   if (!canSeeReports(actor)) deny();

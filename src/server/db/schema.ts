@@ -333,7 +333,7 @@ export const textDrafts = pgTable(
   (t) => [primaryKey({ columns: [t.userId, t.occasionType] })],
 );
 
-/** Salesforce results cached for one America/Chicago day. */
+/** Salesforce results cached for one America/New_York day. */
 export const sfDayCache = pgTable(
   "sf_day_cache",
   {
@@ -1131,7 +1131,7 @@ export const notificationPrefs = pgTable("notification_prefs", {
     .references(() => users.id, { onDelete: "cascade" }),
   kinds: jsonb("kinds").notNull().default(sql`'{}'::jsonb`),
   quietEnabled: boolean("quiet_enabled").notNull().default(true),
-  /** Hours of the day in America/Chicago, 0 to 23. */
+  /** Hours of the day in America/New_York, 0 to 23. */
   quietStartHour: integer("quiet_start_hour").notNull().default(21),
   quietEndHour: integer("quiet_end_hour").notNull().default(7),
   /** The urgent kind comes through quiet hours unless the person turns this off. */

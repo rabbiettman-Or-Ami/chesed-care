@@ -1,8 +1,8 @@
 /**
- * Calendar days for the congregation (America/Chicago). Dates are YYYY-MM-DD
+ * Calendar days for the congregation (America/New_York). Dates are YYYY-MM-DD
  * strings; arithmetic is on noon-UTC instants so daylight saving never moves a day.
  */
-export const CONGREGATION_TZ = "America/Chicago";
+export const CONGREGATION_TZ = "America/New_York";
 export const HOUR_MS = 3_600_000;
 export const DAY_MS = 24 * HOUR_MS;
 

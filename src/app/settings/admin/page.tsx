@@ -60,7 +60,7 @@ const countsLine = (counts: Record<string, number> | null) =>
         .join(" · ")
     : "Done";
 
-const instantDateTime = (d: Date) => new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZone: "America/Chicago" }).format(d);
+const instantDateTime = (d: Date) => new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZone: "America/New_York" }).format(d);
 
 /** Who has anything on the Admin page. Each section keeps its own rule; this only decides whether the page and its links exist for the person. */
 export default async function AdminPage() {

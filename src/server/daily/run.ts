@@ -1,5 +1,5 @@
 /**
- * The single daily job (about 6:00 America/Chicago; see vercel.json and
+ * The single daily job (about 6:00 America/New_York; see vercel.json and
  * src/app/api/cron/daily/route.ts). Its tasks run in order, each on its own: one
  * that fails does not stop the others. Each run of each task is a job_runs row:
  * when, ok or the error's NAME only, and counts only. Nothing here logs a name,

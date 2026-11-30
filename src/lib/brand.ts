@@ -10,8 +10,8 @@ export const DEMO_SHELL = "#3d2a5c";
 export const DEMO_GOLD = "#e9b949";
 export const SHELL = DEMO ? DEMO_SHELL : "#1e2f55";
 export const GROUND = "#f3f5f8";
-export const APP_NAME = DEMO ? "Beit Dugma Care" : "CRC Care";
-export const CONGREGATION_NAME = DEMO ? "Congregation Beit Dugma" : "Central Reform Congregation";
-export const CONGREGATION_SHORT = DEMO ? "Beit Dugma" : "CRC";
+export const APP_NAME = DEMO ? "Or Ami Care" : "CRC Care";
+export const CONGREGATION_NAME = DEMO ? "Congregation Or Ami" : "Central Reform Congregation";
+export const CONGREGATION_SHORT = DEMO ? "Or Ami" : "CRC";
 /** Under the invented congregation's name on the demo's front page. Dugma means example; 5786 is the year the demo was made. */
 export const DEMO_TAGLINE = "Riverton, Missouri · A house of example since 5786";

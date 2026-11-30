@@ -1,6 +1,6 @@
 /**
  * A person's notification choices: which kinds are on (only what they changed is stored; the rest
- * follows the default for their role) and their quiet hours (America/Chicago). Own row only.
+ * follows the default for their role) and their quiet hours (America/New_York). Own row only.
  */
 import { eq } from "drizzle-orm";
 import { PREF_KINDS, type PrefKind } from "@/lib/notice";

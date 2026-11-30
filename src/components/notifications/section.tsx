@@ -128,7 +128,7 @@ export function NotificationsSection({ view }: { view: NotificationsView }) {
                 <input type="checkbox" name="urgentIgnoresQuiet" defaultChecked={prefs.urgentIgnoresQuiet} className={`${checkBox} mt-0.5`} />
                 <span className="text-base">Let urgent Inbox items through, even in quiet hours</span>
               </label>
-              <p className="text-sm text-rubric">Times are St. Louis time. What is held comes as one notification in the morning, or not at all if it is out of date by then.</p>
+              <p className="text-sm text-rubric">Times are Eastern time. What is held comes as one notification in the morning, or not at all if it is out of date by then.</p>
             </fieldset>
             <button type="submit" className={`${btnPrimary} ${btnLaptopNatural}`}>
               Save

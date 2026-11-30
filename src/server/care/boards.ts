@@ -38,7 +38,7 @@ export async function getTodayCare(db: Db, actor: Actor, today: unknown): Promis
   const [{ n: doneToday }] = await db
     .select({ n: count() })
     .from(followUps)
-    .where(and(eq(followUps.ownerUserId, actor.id), sql`(${followUps.doneAt} at time zone 'America/Chicago')::date = ${day}::date`));
+    .where(and(eq(followUps.ownerUserId, actor.id), sql`(${followUps.doneAt} at time zone 'America/New_York')::date = ${day}::date`));
   return { due, attention, doneToday };
 }
 

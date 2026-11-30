@@ -141,7 +141,7 @@ async function holdUrgent(db: Db, userId: string, now: Date): Promise<DeliverOut
   return "held";
 }
 
-/** When the current quiet window began (America/Chicago), for "at most 2 a night". Only meaningful while quiet. */
+/** When the current quiet window began (America/New_York), for "at most 2 a night". Only meaningful while quiet. */
 function quietWindowStart(prefs: Prefs, now: Date): Date {
   const elapsedHours = (chicagoHour(now) - prefs.quietStartHour + 24) % 24;
   const intoHour = (now.getUTCMinutes() * 60 + now.getUTCSeconds()) * 1000 + now.getUTCMilliseconds();

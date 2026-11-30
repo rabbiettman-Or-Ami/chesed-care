@@ -26,5 +26,5 @@ export function dueLabel(today: string, due: string): string {
 
 /** A timestamp as a calendar date in Chicago ("Nov 23, 2026"). */
 export function instantDate(d: Date): string {
-  return new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "America/Chicago" }).format(d);
+  return new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "America/New_York" }).format(d);
 }
